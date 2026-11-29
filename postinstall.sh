@@ -104,9 +104,9 @@ pacman -S --needed --noconfirm ttf-jetbrains-mono-nerd ttf-firacode-nerd ttf-hac
 #    - JetBrains Mono: released 2020 updated 2023, has programming ligatures e.g. != has nicer 19*><% , narrowest of the three
 # Preferred font for menu: SF Pro Display or Inter as my second choice (Noto Sans and Roboto are also good)
 
-#mkdir -p /usr/local/share/fonts
-#mv fonts/* /usr/local/share/fonts/
-#fc-cache -fv
+mkdir -p /usr/local/share/fonts
+mv fonts/* /usr/local/share/fonts/
+fc-cache -fv
 
 echo -e "${GREEN}
 Installing Simagic DKMS Driver${RESET}"
