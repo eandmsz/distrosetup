@@ -234,3 +234,7 @@ systemctl --user -M $username@ enable --now appimage-chmod.path
 # TODO: ls colors should match doublecmd: red for executable files dark gray for dirs
 
 #plymouth-set-default-theme -l
+
+echo "echo if we are not using r8169 driver with r8125 nic, because that will cause flapping"
+lspci -nn | grep -i ethernet
+lsmod | grep -E 'r8169|r8125'
