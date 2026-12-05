@@ -238,3 +238,5 @@ systemctl --user -M $username@ enable --now appimage-chmod.path
 echo "echo if we are not using r8169 driver with r8125 nic, because that will cause flapping"
 lspci -nn | grep -i ethernet
 lsmod | grep -E 'r8169|r8125'
+pacman -Ss r8125 # Check available drivers
+pacman -Syu cachyos-znver4/linux-cachyos-bore-r8125 # Install for BORE Zen4 optimized kernel
